@@ -1,4 +1,4 @@
-This simple tool to create custom outfits for *Digimon Story: Time Stranger*.  
+This is simple tool to create custom outfits for *Digimon Story: Time Stranger*.  
 Fill in all fields, download the ZIP, and add the generated files to your mod. You only need to include the 3D model files.  
 
 - The item will be automatically added to the Bartender's shop and the clothing shop in Shinjuku. You can edit that in shop.mbe.
