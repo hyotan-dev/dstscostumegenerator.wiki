@@ -18,7 +18,7 @@ This is an overview of the files created by the Costume Generator and their purp
 - 📁 **shop.mbe**
 	- 📄 **001_shop_lineup.ap.csv**: Determines which items are available for purchase at each shop. `9` is the clothing shop in Shinjuku. `91`, `92`, `93`, `94`, `95` and `96` corresponds to the Bartender shop at different points in the story.
 - 📁 **union_model.mbe**
-	- 📄 **000_union_model.ap.csv**: Contains the internal costume name and the name of the face model used by each costume.
+	- 📄 **000_union_model.ap.csv**: Contains the internal costume name and the name of the face model used by each costume. ⚠️ The value in the first column must be exactly 13 characters long, and start with `pc001` or `pc002`. Otherwise, the game crashes when attempting to load the operator model during cutscenes. The Costume Generator handles this automatically.
 
 📁 **patch_text## / text**
 - 📁 **item_explanation.mbe**
